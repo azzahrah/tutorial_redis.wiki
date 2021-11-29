@@ -1,3 +1,6 @@
+
+[Sumber Artikel](https://codedestine.com/redis-jedis-pub-sub-java/)
+
 Setup java
 ```
 <dependency>
